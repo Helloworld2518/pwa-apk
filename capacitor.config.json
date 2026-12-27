@@ -1,5 +1,15 @@
 {
   "appId": "com.custom.facebook",
   "appName": "Facebook",
-  "webDir": "dist"
+  "webDir": "dist",
+  "server": {
+    "url": "https://m.facebook.com",
+    "cleartext": false,
+    "allowNavigation": [
+      "m.facebook.com",
+      "*.facebook.com",
+      "*.fbcdn.net",
+      "*.fbsbx.com"
+    ]
+  }
 }
