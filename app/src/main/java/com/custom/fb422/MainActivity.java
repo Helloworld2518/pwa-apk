@@ -13,6 +13,12 @@ public class MainActivity extends Activity {
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
 
+        try {
+            ProviderInstaller.installIfNeeded(getApplicationContext());
+        } catch (Exception e) {
+            Toast.makeText(this, "TLS 1.2 GMS tidak tersedia: " + e.getMessage(), Toast.LENGTH_LONG).show();
+        }
+
         webView = new WebView(this);
         WebSettings settings = webView.getSettings();
         settings.setJavaScriptEnabled(true);
