@@ -1,0 +1,5 @@
+com/custom/fb422/BuildConfig.java
+ com.custom.fb422.BuildConfig
+com/custom/fb422/MainActivity.java
+ com.custom.fb422.MainActivity
+ com.custom.fb422.MainActivity$1
